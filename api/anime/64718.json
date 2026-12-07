@@ -1,0 +1,124 @@
+{
+  "turkanime": {
+    "isim": "Ghost Meets Gal!",
+    "slug": "ghost-meets-gal",
+    "episodes": []
+  },
+  "jikan": {
+    "mal_id": 64718,
+    "image_url": "https://cdn.myanimelist.net/images/anime/1800/159261.jpg",
+    "trailer_id": null,
+    "title": "Ghost Meets Gal!",
+    "title_english": null,
+    "type": "TV",
+    "source": "4-koma manga",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2026,
+    "season": "fall",
+    "airing": true,
+    "aired": {
+      "from": "2026-09-05T00:00:00+00:00",
+      "to": null
+    },
+    "duration": "2 min.",
+    "rating": "PG-13 - Teens 13 or older",
+    "score": 5.95,
+    "popularity": 10282,
+    "synopsis": "Cardfight!! Vanguard spin-off centered on two girls aiming to become idols.(Source: Official X Account)",
+    "genres": [],
+    "themes": [
+      60
+    ],
+    "demographics": [],
+    "studios": [
+      3335
+    ],
+    "relations": [
+      {
+        "relation": "Parent Story",
+        "entries": [
+          9539
+        ]
+      }
+    ],
+    "episode_list": [
+      {
+        "episode_number": 1,
+        "title": "Season for Encounters",
+        "aired": "Sep 5, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 2,
+        "title": "Entrance Ceremony and the Headmaster",
+        "aired": "Sep 12, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 3,
+        "title": "Dorm Leader Alestiel!",
+        "aired": "Sep 19, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 4,
+        "title": "Survive! The Drill Sergeant's Dance Lesson",
+        "aired": "Sep 26, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 5,
+        "title": "Even a Failure Like Me",
+        "aired": "Oct 3, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 6,
+        "title": "Master of the Lunar Night",
+        "aired": "Oct 10, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 7,
+        "title": "Giants, Cannonballs, and the Disciplinary Committee",
+        "aired": "Oct 17, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 8,
+        "title": "Path to the Live Concert",
+        "aired": "Oct 24, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 9,
+        "title": "Dragon Gal VS Dragon Princess",
+        "aired": "Oct 31, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 11,
+        "title": "Two Hearts, and the Real Me",
+        "aired": "Dec 5, 2026",
+        "filler": false,
+        "recap": false
+      }
+    ]
+  },
+  "anilist": {
+    "id": 214703,
+    "banner_image": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214703-iXoaVH6UkiZd.png"
+  },
+  "synopsis_tr": "Kart dövüşü!! Vanguard spin-off'u, idol olmayı hedefleyen iki kıza odaklanıyor.(Kaynak: Resmi X Hesabı)"
+}
