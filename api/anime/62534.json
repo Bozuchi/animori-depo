@@ -1,0 +1,70 @@
+{
+  "turkanime": {
+    "isim": "Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen",
+    "slug": "shin-tennis-no-oujisama-u-17-world-cup-kesshou-member-ketteisen",
+    "episodes": []
+  },
+  "jikan": {
+    "mal_id": 62534,
+    "image_url": "https://cdn.myanimelist.net/images/anime/1529/159518.jpg",
+    "trailer_id": "LLCVfhquaAU",
+    "title": "Shin Tennis no Oujisama: U-17 World Cup - Kesshou Member Ketteisen",
+    "title_english": "The Prince of Tennis II: U-17 World Cup - Final Member Selection Match",
+    "type": "TV",
+    "source": "Manga",
+    "status": "Currently Airing",
+    "episodes": 13,
+    "year": 2026,
+    "season": "fall",
+    "airing": true,
+    "aired": {
+      "from": "2026-10-01T00:00:00+00:00",
+      "to": "2026-12-24T00:00:00+00:00"
+    },
+    "duration": "23 min. per ep.",
+    "rating": "PG-13 - Teens 13 or older",
+    "score": 6.53,
+    "popularity": 10780,
+    "synopsis": "Sequel toShin Tennis no Oujisama: U-17 World Cup Semifinal.",
+    "genres": [
+      30
+    ],
+    "themes": [
+      23
+    ],
+    "demographics": [
+      27
+    ],
+    "studios": [
+      463
+    ],
+    "relations": [
+      {
+        "relation": "Prequel",
+        "entries": [
+          55570
+        ]
+      },
+      {
+        "relation": "Adaptation",
+        "entries": [
+          12965
+        ]
+      }
+    ],
+    "episode_list": []
+  },
+  "anilist": {
+    "id": 199068,
+    "banner_image": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199068-2afNaytl50Ko.png"
+  },
+  "tmdb": {
+    "id": 205493,
+    "type": "tv",
+    "season": 3,
+    "episode_offset": 0,
+    "name": "The Prince of Tennis II U-17 WORLD CUP"
+  },
+  "synopsis_tr": "Shin Tennis no Oujisama'nın devamı: 17 Yaş Altı Dünya Kupası Yarı Finali."
+}
