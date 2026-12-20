@@ -12,11 +12,11 @@
     "title_english": "Aoashi Season 2",
     "type": "TV",
     "source": "Manga",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "airing": true,
+    "airing": false,
     "aired": {
       "from": "2026-10-04T00:00:00+00:00",
       "to": null
@@ -24,7 +24,7 @@
     "duration": "24 min.",
     "rating": "PG-13 - Teens 13 or older",
     "score": 8.34,
-    "popularity": 3425,
+    "popularity": 3419,
     "synopsis": "Second season ofAo Ashi.",
     "genres": [
       30
