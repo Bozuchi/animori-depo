@@ -111895,7 +111895,7 @@
     "year": 2021,
     "season": "spring",
     "score": 7.85,
-    "popularity": 6350,
+    "popularity": 6351,
     "genres": [
       1,
       2,
@@ -114447,8 +114447,8 @@
     "episodes": 5,
     "year": 2020,
     "season": "summer",
-    "score": 7.44,
-    "popularity": 8242,
+    "score": 7.43,
+    "popularity": 8260,
     "genres": [
       10
     ],
@@ -116307,6 +116307,32 @@
     "demographics": [],
     "studios": [
       51
+    ]
+  },
+  {
+    "mal_id": 49448,
+    "anilist_id": 136862,
+    "title": "Ni Tian Zhizun",
+    "title_english": "Against The Sky Supreme",
+    "slug": "ni-tian-zhizun",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx136862-s2HpY8Lg8qTS.jpg",
+    "type": "ONA",
+    "status": "Currently Airing",
+    "episodes": 580,
+    "year": 2021,
+    "season": "summer",
+    "score": 7.25,
+    "popularity": 10408,
+    "genres": [
+      1,
+      10
+    ],
+    "themes": [
+      17
+    ],
+    "demographics": [],
+    "studios": [
+      2059
     ]
   },
   {
@@ -121869,7 +121895,7 @@
     "year": 2023,
     "season": "spring",
     "score": 7.73,
-    "popularity": 10064,
+    "popularity": 10066,
     "genres": [
       1,
       2,
@@ -123308,7 +123334,7 @@
     "year": 2023,
     "season": "spring",
     "score": 8.02,
-    "popularity": 8267,
+    "popularity": 8264,
     "genres": [
       1,
       2,
@@ -124629,7 +124655,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.73,
-    "popularity": 3087,
+    "popularity": 3086,
     "genres": [
       4,
       7,
@@ -128900,6 +128926,34 @@
     ]
   },
   {
+    "mal_id": 54437,
+    "anilist_id": 165524,
+    "title": "Lian Qi Shiwan Nian",
+    "title_english": "One Hundred Thousand Years of Qi Refining",
+    "slug": "lian-qi-shiwan-nian",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b165524-XMXXm35IgGAB.jpg",
+    "type": "ONA",
+    "status": "Currently Airing",
+    "episodes": 420,
+    "year": 2023,
+    "season": "winter",
+    "score": 7.37,
+    "popularity": 10437,
+    "genres": [
+      1,
+      2,
+      10
+    ],
+    "themes": [
+      13,
+      17
+    ],
+    "demographics": [],
+    "studios": [
+      2059
+    ]
+  },
+  {
     "mal_id": 54449,
     "anilist_id": 161476,
     "title": "Ishura",
@@ -131422,7 +131476,7 @@
     "year": 2023,
     "season": "summer",
     "score": 8.48,
-    "popularity": 6567,
+    "popularity": 6566,
     "genres": [
       1,
       2,
@@ -132633,7 +132687,7 @@
     "year": 2023,
     "season": "fall",
     "score": 8.32,
-    "popularity": 8718,
+    "popularity": 8717,
     "genres": [
       1,
       2,
@@ -135001,7 +135055,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.93,
-    "popularity": 3147,
+    "popularity": 3142,
     "genres": [
       1,
       10
@@ -135910,6 +135964,29 @@
     "demographics": [],
     "studios": [
       24
+    ]
+  },
+  {
+    "mal_id": 58122,
+    "anilist_id": 174181,
+    "title": "Succubus ★ Connect!",
+    "title_english": null,
+    "slug": "succubus-connect",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174181-vHbr7mnWOxK7.png",
+    "type": "OVA",
+    "status": "Finished Airing",
+    "episodes": 4,
+    "year": 2024,
+    "season": "spring",
+    "score": 5.91,
+    "popularity": 11480,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      767
     ]
   },
   {
@@ -136905,7 +136982,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.13,
-    "popularity": 4362,
+    "popularity": 4358,
     "genres": [
       2,
       4,
@@ -138371,8 +138448,8 @@
     "episodes": 13,
     "year": 2026,
     "season": "fall",
-    "score": 7.8,
-    "popularity": 2586,
+    "score": 7.79,
+    "popularity": 2583,
     "genres": [
       1,
       8
@@ -139040,7 +139117,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.09,
-    "popularity": 5186,
+    "popularity": 5184,
     "genres": [
       2,
       10
@@ -139589,8 +139666,8 @@
     "episodes": null,
     "year": 2024,
     "season": "fall",
-    "score": 7.61,
-    "popularity": 7914,
+    "score": 7.6,
+    "popularity": 7889,
     "genres": [
       12
     ],
@@ -139638,12 +139715,12 @@
     "slug": "dark-machine-the-animation",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx179876-Wg62CAzp5WQ1.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 11,
     "year": 2026,
     "season": "fall",
-    "score": 5.45,
-    "popularity": 9072,
+    "score": 5.9,
+    "popularity": 8991,
     "genres": [],
     "themes": [
       18,
@@ -140827,7 +140904,7 @@
     "year": 2026,
     "season": "summer",
     "score": 6.8,
-    "popularity": 2200,
+    "popularity": 2197,
     "genres": [
       1,
       2,
@@ -142882,6 +142959,35 @@
     ]
   },
   {
+    "mal_id": 60348,
+    "anilist_id": 202282,
+    "title": "Disney Twisted-Wonderland The Animation: Episode of Savanaclaw",
+    "title_english": null,
+    "slug": "disney-twisted-wonderland-the-animation-episode-of-savanaclaw",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202282-gGj9USPkRIJ6.jpg",
+    "type": "ONA",
+    "status": "Currently Airing",
+    "episodes": 8,
+    "year": 2026,
+    "season": "fall",
+    "score": null,
+    "popularity": 8556,
+    "genres": [
+      10
+    ],
+    "themes": [
+      62,
+      23
+    ],
+    "demographics": [
+      27
+    ],
+    "studios": [
+      96,
+      894
+    ]
+  },
+  {
     "mal_id": 60371,
     "anilist_id": 184951,
     "title": "Seihantai na Kimi to Boku",
@@ -144121,7 +144227,7 @@
     "year": 2025,
     "season": "spring",
     "score": 6.46,
-    "popularity": 9401,
+    "popularity": 9402,
     "genres": [
       1,
       2,
@@ -144241,6 +144347,29 @@
     ],
     "studios": [
       1380
+    ]
+  },
+  {
+    "mal_id": 60720,
+    "anilist_id": 183742,
+    "title": "Ajin ga Osuki nan desu ne",
+    "title_english": null,
+    "slug": "ajin-ga-osuki-nan-desu-ne",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183742-WOUbrnj69mhF.png",
+    "type": "OVA",
+    "status": "Finished Airing",
+    "episodes": 2,
+    "year": 2025,
+    "season": "winter",
+    "score": 6.44,
+    "popularity": 11175,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      2530
     ]
   },
   {
@@ -144525,7 +144654,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.75,
-    "popularity": 3807,
+    "popularity": 3794,
     "genres": [
       1,
       24
@@ -144797,7 +144926,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.36,
-    "popularity": 4341,
+    "popularity": 4333,
     "genres": [
       1,
       10,
@@ -145090,8 +145219,8 @@
     "episodes": 23,
     "year": 2026,
     "season": "fall",
-    "score": 6.25,
-    "popularity": 6663,
+    "score": 6.23,
+    "popularity": 6660,
     "genres": [
       1,
       2,
@@ -145820,7 +145949,7 @@
     "year": 2026,
     "season": "fall",
     "score": 8.29,
-    "popularity": 2221,
+    "popularity": 2219,
     "genres": [
       22,
       30
@@ -146071,7 +146200,7 @@
     "year": 2026,
     "season": "winter",
     "score": 8.99,
-    "popularity": 1098,
+    "popularity": 1097,
     "genres": [
       1,
       2,
@@ -146320,7 +146449,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.85,
-    "popularity": 2342,
+    "popularity": 2330,
     "genres": [
       4,
       9
@@ -147397,7 +147526,7 @@
     "year": 2026,
     "season": "fall",
     "score": 8.9,
-    "popularity": 1443,
+    "popularity": 1438,
     "genres": [
       1,
       10
@@ -147533,8 +147662,8 @@
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 6.81,
-    "popularity": 4650,
+    "score": 6.8,
+    "popularity": 4641,
     "genres": [
       1,
       10
@@ -148987,12 +149116,12 @@
     "slug": "chitose-kun-wa-ramune-bin-no-naka-part-2",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198727-BL0JTpg0G8tq.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 11,
     "year": 2026,
     "season": "winter",
-    "score": 7.57,
-    "popularity": 4459,
+    "score": 7.55,
+    "popularity": 4441,
     "genres": [
       4,
       22
@@ -149176,7 +149305,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.58,
-    "popularity": 5378,
+    "popularity": 5372,
     "genres": [
       2
     ],
@@ -149313,8 +149442,8 @@
     "episodes": 13,
     "year": 2026,
     "season": "fall",
-    "score": 6.84,
-    "popularity": 8024,
+    "score": 6.83,
+    "popularity": 7990,
     "genres": [
       1,
       8
@@ -149426,7 +149555,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.49,
-    "popularity": 7610,
+    "popularity": 7609,
     "genres": [
       36
     ],
@@ -149597,12 +149726,12 @@
     "slug": "choujun-choujou-senpai",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200294-E6KIgkFaJOfG.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 6.72,
-    "popularity": 6633,
+    "score": 6.89,
+    "popularity": 6574,
     "genres": [
       4
     ],
@@ -150501,7 +150630,7 @@
     "year": 2026,
     "season": "winter",
     "score": 7.68,
-    "popularity": 7546,
+    "popularity": 7544,
     "genres": [
       1,
       7
@@ -150529,7 +150658,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.12,
-    "popularity": 6140,
+    "popularity": 6130,
     "genres": [
       1,
       2,
@@ -150710,8 +150839,8 @@
     "episodes": 10,
     "year": 2026,
     "season": "fall",
-    "score": 6.64,
-    "popularity": 4302,
+    "score": 6.63,
+    "popularity": 4300,
     "genres": [
       1,
       22,
@@ -150940,8 +151069,8 @@
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 6.48,
-    "popularity": 4259,
+    "score": 6.47,
+    "popularity": 4238,
     "genres": [
       10,
       22
@@ -150967,7 +151096,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.72,
-    "popularity": 2173,
+    "popularity": 2161,
     "genres": [
       22
     ],
@@ -151255,7 +151384,7 @@
     "year": 2026,
     "season": "fall",
     "score": 8.06,
-    "popularity": 3353,
+    "popularity": 3350,
     "genres": [
       1,
       2,
@@ -151361,7 +151490,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.3,
-    "popularity": 3539,
+    "popularity": 3516,
     "genres": [
       10
     ],
@@ -151543,12 +151672,12 @@
     "slug": "tsuihou-sareta-cheat-fuyo-majutsushi-wa-kimama-na-second-life-wo-ouka-suru-ore-wa-buki-dake-ja-naku-arayuru-mono-ni-kyouka-point-wo-fuyo-dekiru-shi-ore-no-ishi-de-itsudemo-kouka-wo-kaijo-dekiru-kedo-nokotta-hitotachi-daijoubu",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b207329-6VPeZIDfF4Sr.png",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 7.3,
-    "popularity": 2756,
+    "score": 7.35,
+    "popularity": 2698,
     "genres": [
       1,
       4,
@@ -152109,7 +152238,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.41,
-    "popularity": 6922,
+    "popularity": 6911,
     "genres": [
       2,
       10,
@@ -152133,12 +152262,12 @@
     "slug": "shiotaiou-no-satou-san-ga-ore-ni-dake-amai",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209502-C81oN8M4Smlo.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 6.4,
-    "popularity": 4251,
+    "score": 6.44,
+    "popularity": 4206,
     "genres": [
       4,
       22
@@ -152497,6 +152626,29 @@
     ]
   },
   {
+    "mal_id": 63846,
+    "anilist_id": 209981,
+    "title": "Heart Mark Oome",
+    "title_english": null,
+    "slug": "heart-mark-oome",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209981-rXlkRNX1unMb.png",
+    "type": "OVA",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2026,
+    "season": "spring",
+    "score": 7.49,
+    "popularity": 11966,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      405
+    ]
+  },
+  {
     "mal_id": 6392,
     "anilist_id": 6392,
     "title": "Issho ni Training: Training with Hinako",
@@ -152612,7 +152764,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.07,
-    "popularity": 4359,
+    "popularity": 4344,
     "genres": [
       2,
       4,
@@ -152772,7 +152924,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.28,
-    "popularity": 4274,
+    "popularity": 4269,
     "genres": [
       1,
       10
@@ -152823,8 +152975,8 @@
     "episodes": 20,
     "year": 2026,
     "season": "fall",
-    "score": 6.55,
-    "popularity": 6894,
+    "score": 6.54,
+    "popularity": 6884,
     "genres": [
       4
     ],
@@ -152876,8 +153028,8 @@
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 5.25,
-    "popularity": 9552,
+    "score": 5.24,
+    "popularity": 9544,
     "genres": [],
     "themes": [
       18
@@ -153088,8 +153240,8 @@
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 7.98,
-    "popularity": 6906,
+    "score": 7.99,
+    "popularity": 6891,
     "genres": [
       30
     ],
@@ -153117,7 +153269,7 @@
     "year": 2026,
     "season": "fall",
     "score": 8.5,
-    "popularity": 2646,
+    "popularity": 2637,
     "genres": [
       8,
       22
@@ -153221,8 +153373,8 @@
     "episodes": 14,
     "year": 2026,
     "season": "fall",
-    "score": 5.94,
-    "popularity": 10168,
+    "score": 5.93,
+    "popularity": 10156,
     "genres": [],
     "themes": [
       60
@@ -153294,7 +153446,7 @@
     "year": 2026,
     "season": "summer",
     "score": 7.24,
-    "popularity": 9970,
+    "popularity": 9966,
     "genres": [
       4
     ],
@@ -153475,8 +153627,8 @@
     "episodes": null,
     "year": null,
     "season": null,
-    "score": 6.44,
-    "popularity": 8070,
+    "score": 6.47,
+    "popularity": 8026,
     "genres": [
       37
     ],
