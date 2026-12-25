@@ -1,0 +1,53 @@
+{
+  "turkanime": {
+    "isim": "Dearest Blue",
+    "slug": "dearest-blue",
+    "episodes": []
+  },
+  "jikan": {
+    "mal_id": 58123,
+    "image_url": "https://cdn.myanimelist.net/images/anime/1423/142059.jpg",
+    "trailer_id": null,
+    "title": "Dearest Blue",
+    "title_english": null,
+    "type": "OVA",
+    "source": "Visual novel",
+    "status": "Finished Airing",
+    "episodes": 4,
+    "year": 2024,
+    "season": "spring",
+    "airing": false,
+    "aired": {
+      "from": "2024-04-26T00:00:00+00:00",
+      "to": "2025-10-31T00:00:00+00:00"
+    },
+    "duration": "25 min. per ep.",
+    "rating": "Rx - Hentai",
+    "score": 5.75,
+    "popularity": 11589,
+    "synopsis": "Rio and Mamoru are childhood friends and love each other, but have not yet managed to confess their feelings to each other. Rio won a beauty contest where she became an idol and now works under a big agency. There's just one problem: With her increasing popularity, Rio is falling into the eyes of some powerful malevolent men who are playing a more macabre game. This game is about watching Rio suffer and making her sacrifice everything. When Mamoru finds out about this, he sets his sights on protecting Rio, but will he really be able to protect her?",
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      365
+    ],
+    "relations": [
+      {
+        "relation": "Other",
+        "entries": [
+          42757
+        ]
+      }
+    ],
+    "episode_list": []
+  },
+  "anilist": {
+    "id": 174184,
+    "banner_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/174184-lPhIQjEadkv3.jpg",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174184-N7eCrGXa2isV.png"
+  },
+  "synopsis_tr": "Rio ve Mamoru çocukluk arkadaşlarıdır ve birbirlerini severler ancak henüz birbirlerine duygularını itiraf etmeyi başaramamışlardır. Rio bir güzellik yarışmasını kazanarak idol haline geldi ve şu anda büyük bir ajans altında çalışıyor. Tek bir sorun var: Popülaritesinin artmasıyla birlikte Rio, daha korkunç bir oyun oynayan bazı güçlü, kötü niyetli adamların gözüne giriyor. Bu oyun Rio'nun acı çekmesini izlemek ve onun her şeyi feda etmesini sağlamakla ilgili. Mamoru bunu öğrendiğinde gözünü Rio'ya diker ama onu gerçekten koruyabilecek mi?"
+}

@@ -121895,7 +121895,7 @@
     "year": 2023,
     "season": "spring",
     "score": 7.73,
-    "popularity": 10071,
+    "popularity": 10072,
     "genres": [
       1,
       2,
@@ -123334,7 +123334,7 @@
     "year": 2023,
     "season": "spring",
     "score": 8.02,
-    "popularity": 8265,
+    "popularity": 8264,
     "genres": [
       1,
       2,
@@ -124655,7 +124655,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.71,
-    "popularity": 3086,
+    "popularity": 3084,
     "genres": [
       4,
       7,
@@ -128235,6 +128235,32 @@
     ]
   },
   {
+    "mal_id": 53907,
+    "anilist_id": 159454,
+    "title": "Tom to Jerry Gokko",
+    "title_english": "Tom and Jerry",
+    "slug": "tom-to-jerry-gokko",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159454-I5i5E5kXDsEY.png",
+    "type": "TV",
+    "status": "Finished Airing",
+    "episodes": 30,
+    "year": 2022,
+    "season": "fall",
+    "score": 6.65,
+    "popularity": 13303,
+    "genres": [
+      4
+    ],
+    "themes": [],
+    "demographics": [
+      15
+    ],
+    "studios": [
+      866,
+      1763
+    ]
+  },
+  {
     "mal_id": 53911,
     "anilist_id": 162291,
     "title": "Nanatsu no Taizai: Ensa no Edinburgh Part 2",
@@ -131124,6 +131150,29 @@
     ]
   },
   {
+    "mal_id": 55548,
+    "anilist_id": 164239,
+    "title": "So_low",
+    "title_english": null,
+    "slug": "so-low",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx164239-4RhY0BZyGWf2.png",
+    "type": "OVA",
+    "status": "Finished Airing",
+    "episodes": 4,
+    "year": 2023,
+    "season": "summer",
+    "score": 6.17,
+    "popularity": 11088,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      2014
+    ]
+  },
+  {
     "mal_id": 55570,
     "anilist_id": 165810,
     "title": "Shin Tennis no Oujisama: U-17 World Cup Semifinal",
@@ -131521,8 +131570,8 @@
     "episodes": 180,
     "year": 2023,
     "season": "summer",
-    "score": 8.48,
-    "popularity": 6566,
+    "score": 8.47,
+    "popularity": 6564,
     "genres": [
       1,
       2,
@@ -132733,7 +132782,7 @@
     "year": 2023,
     "season": "fall",
     "score": 8.33,
-    "popularity": 8718,
+    "popularity": 8720,
     "genres": [
       1,
       2,
@@ -136036,6 +136085,29 @@
     ]
   },
   {
+    "mal_id": 58123,
+    "anilist_id": 174184,
+    "title": "Dearest Blue",
+    "title_english": null,
+    "slug": "dearest-blue",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174184-N7eCrGXa2isV.png",
+    "type": "OVA",
+    "status": "Finished Airing",
+    "episodes": 4,
+    "year": 2024,
+    "season": "spring",
+    "score": 5.75,
+    "popularity": 11589,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      365
+    ]
+  },
+  {
     "mal_id": 58125,
     "anilist_id": 174788,
     "title": "Look Back",
@@ -137285,6 +137357,29 @@
     "demographics": [],
     "studios": [
       406
+    ]
+  },
+  {
+    "mal_id": 58638,
+    "anilist_id": 176907,
+    "title": "Ito wo Yoru",
+    "title_english": null,
+    "slug": "ito-wo-yoru",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176907-YzsMqplVkGQ3.jpg",
+    "type": "OVA",
+    "status": "Finished Airing",
+    "episodes": 2,
+    "year": 2024,
+    "season": "summer",
+    "score": 5.65,
+    "popularity": 11610,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      2530
     ]
   },
   {
@@ -139186,7 +139281,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.09,
-    "popularity": 5180,
+    "popularity": 5178,
     "genres": [
       2,
       10
@@ -139735,8 +139830,8 @@
     "episodes": null,
     "year": 2024,
     "season": "fall",
-    "score": 7.6,
-    "popularity": 7889,
+    "score": 7.61,
+    "popularity": 7891,
     "genres": [
       12
     ],
@@ -140968,12 +141063,12 @@
     "slug": "tsuihou-sareta-tensei-juukishi-wa-game-chishiki-de-musou-suru",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx180136-gtMTCRlOD4OE.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 26,
     "year": 2026,
     "season": "summer",
-    "score": 6.8,
-    "popularity": 2196,
+    "score": 6.98,
+    "popularity": 2162,
     "genres": [
       1,
       2,
@@ -143062,8 +143157,8 @@
     "episodes": 8,
     "year": 2026,
     "season": "fall",
-    "score": 6.79,
-    "popularity": 8396,
+    "score": 6.98,
+    "popularity": 8340,
     "genres": [
       10
     ],
@@ -144319,7 +144414,7 @@
     "year": 2025,
     "season": "spring",
     "score": 6.46,
-    "popularity": 9405,
+    "popularity": 9406,
     "genres": [
       1,
       2,
@@ -144746,7 +144841,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.74,
-    "popularity": 3784,
+    "popularity": 3768,
     "genres": [
       1,
       24
@@ -144880,8 +144975,8 @@
     "episodes": 2,
     "year": 2025,
     "season": "spring",
-    "score": 6.47,
-    "popularity": 11467,
+    "score": 6.48,
+    "popularity": 11474,
     "genres": [
       12
     ],
@@ -145018,7 +145113,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.35,
-    "popularity": 4326,
+    "popularity": 4318,
     "genres": [
       1,
       10,
@@ -145311,8 +145406,8 @@
     "episodes": 23,
     "year": 2026,
     "season": "fall",
-    "score": 6.22,
-    "popularity": 6653,
+    "score": 6.21,
+    "popularity": 6654,
     "genres": [
       1,
       2,
@@ -146041,7 +146136,7 @@
     "year": 2026,
     "season": "fall",
     "score": 8.29,
-    "popularity": 2216,
+    "popularity": 2210,
     "genres": [
       22,
       30
@@ -146292,7 +146387,7 @@
     "year": 2026,
     "season": "winter",
     "score": 8.99,
-    "popularity": 1095,
+    "popularity": 1092,
     "genres": [
       1,
       2,
@@ -146541,7 +146636,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.85,
-    "popularity": 2323,
+    "popularity": 2313,
     "genres": [
       4,
       9
@@ -146617,8 +146712,8 @@
     "episodes": 2,
     "year": 2025,
     "season": "spring",
-    "score": 7.23,
-    "popularity": 11089,
+    "score": 7.24,
+    "popularity": 11091,
     "genres": [
       12
     ],
@@ -147618,7 +147713,7 @@
     "year": 2026,
     "season": "fall",
     "score": 8.9,
-    "popularity": 1437,
+    "popularity": 1434,
     "genres": [
       1,
       10
@@ -147755,7 +147850,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.8,
-    "popularity": 4637,
+    "popularity": 4631,
     "genres": [
       1,
       10
@@ -148710,8 +148805,8 @@
     "episodes": null,
     "year": 2025,
     "season": "fall",
-    "score": 7.49,
-    "popularity": 10687,
+    "score": 7.48,
+    "popularity": 10652,
     "genres": [
       12
     ],
@@ -149420,7 +149515,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.58,
-    "popularity": 5369,
+    "popularity": 5367,
     "genres": [
       2
     ],
@@ -149665,12 +149760,12 @@
     "slug": "tetsuryou-meet-with-tetsudou-musume",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199594-moYKzlfIH03U.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 6.48,
-    "popularity": 7602,
+    "score": 6.64,
+    "popularity": 7567,
     "genres": [
       36
     ],
@@ -150773,7 +150868,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.11,
-    "popularity": 6124,
+    "popularity": 6119,
     "genres": [
       1,
       2,
@@ -150954,8 +151049,8 @@
     "episodes": 10,
     "year": 2026,
     "season": "fall",
-    "score": 6.63,
-    "popularity": 4296,
+    "score": 6.62,
+    "popularity": 4295,
     "genres": [
       1,
       22,
@@ -151068,8 +151163,8 @@
     "episodes": 1,
     "year": 2026,
     "season": "fall",
-    "score": 6.49,
-    "popularity": 9618,
+    "score": 6.5,
+    "popularity": 9616,
     "genres": [
       4,
       24
@@ -151185,7 +151280,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.47,
-    "popularity": 4221,
+    "popularity": 4207,
     "genres": [
       10,
       22
@@ -151211,7 +151306,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.72,
-    "popularity": 2154,
+    "popularity": 2148,
     "genres": [
       22
     ],
@@ -151498,8 +151593,8 @@
     "episodes": 1,
     "year": 2026,
     "season": "fall",
-    "score": 8.06,
-    "popularity": 3346,
+    "score": 8.05,
+    "popularity": 3344,
     "genres": [
       1,
       2,
@@ -151605,7 +151700,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.3,
-    "popularity": 3509,
+    "popularity": 3496,
     "genres": [
       10
     ],
@@ -152353,7 +152448,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.4,
-    "popularity": 6908,
+    "popularity": 6906,
     "genres": [
       2,
       10,
@@ -153034,12 +153129,12 @@
     "slug": "hyouken-no-majutsushi-ga-sekai-wo-suberu-ii",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212503-sXBpRZr96c4e.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 6.27,
-    "popularity": 4258,
+    "score": 6.2,
+    "popularity": 4224,
     "genres": [
       1,
       10
@@ -153091,7 +153186,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.55,
-    "popularity": 6876,
+    "popularity": 6874,
     "genres": [
       4
     ],
@@ -153329,8 +153424,8 @@
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 7.46,
-    "popularity": 5300,
+    "score": 7.47,
+    "popularity": 5295,
     "genres": [
       1,
       4
@@ -153379,12 +153474,12 @@
     "slug": "koori-no-jouheki-2nd-season",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213805-Nokui3uWlIlw.png",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 13,
     "year": 2026,
     "season": "fall",
-    "score": 8.5,
-    "popularity": 2632,
+    "score": 8.57,
+    "popularity": 2603,
     "genres": [
       8,
       22
@@ -153489,7 +153584,7 @@
     "year": 2026,
     "season": "fall",
     "score": 5.93,
-    "popularity": 10157,
+    "popularity": 10155,
     "genres": [],
     "themes": [
       60
@@ -153561,7 +153656,7 @@
     "year": 2026,
     "season": "summer",
     "score": 7.24,
-    "popularity": 9965,
+    "popularity": 9964,
     "genres": [
       4
     ],

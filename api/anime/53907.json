@@ -1,0 +1,273 @@
+{
+  "turkanime": {
+    "isim": "Tom to Jerry Gokko",
+    "slug": "tom-to-jerry-gokko",
+    "episodes": []
+  },
+  "jikan": {
+    "mal_id": 53907,
+    "image_url": "https://cdn.myanimelist.net/images/anime/1871/153977.jpg",
+    "trailer_id": null,
+    "title": "Tom to Jerry Gokko",
+    "title_english": "Tom and Jerry",
+    "type": "TV",
+    "source": "Other",
+    "status": "Finished Airing",
+    "episodes": 30,
+    "year": 2022,
+    "season": "fall",
+    "airing": false,
+    "aired": {
+      "from": "2022-11-11T00:00:00+00:00",
+      "to": "2026-05-05T00:00:00+00:00"
+    },
+    "duration": "1 min. per ep.",
+    "rating": "G - All Ages",
+    "score": 6.65,
+    "popularity": 13303,
+    "synopsis": "To celebrate \"Cheese Day,\" (November 11 in Japan), Cartoon Network Japan aired an anime spin onTom and Jerrythat combines the fast-paced humor of the original with a cute, \"pop\" worldview. The pair are joined by the diaper-wearing Tuffy Mouse, another recurring character from the classic cartoon.(Source: Crunchyroll)",
+    "genres": [
+      4
+    ],
+    "themes": [],
+    "demographics": [
+      15
+    ],
+    "studios": [
+      866,
+      1763
+    ],
+    "relations": [
+      {
+        "relation": "Alternative Version",
+        "entries": [
+          50001
+        ]
+      },
+      {
+        "relation": "Other",
+        "entries": [
+          58035
+        ]
+      }
+    ],
+    "episode_list": [
+      {
+        "episode_number": 1,
+        "title": "Doki Doki! Party time!",
+        "aired": "Feb 3, 2023",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 2,
+        "title": "Rainbow Candy Shop",
+        "aired": "Feb 9, 2023",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 3,
+        "title": "Fluffy! Bakery",
+        "aired": "Feb 10, 2023",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 4,
+        "title": "Bubble! Bath Time",
+        "aired": "Feb 22, 2023",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 5,
+        "title": "Sleepless Night",
+        "aired": "Apr 4, 2023",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 6,
+        "title": "Kitchen Fight",
+        "aired": "Mar 5, 2023",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 7,
+        "title": "Dollhouse",
+        "aired": "Sep 5, 2023",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 8,
+        "title": "Cheese Day",
+        "aired": "Nov 5, 2023",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 9,
+        "title": "Tom and Jerry Diner",
+        "aired": "Mar 5, 2024",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 10,
+        "title": "Squeeze",
+        "aired": "Apr 5, 2024",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 11,
+        "title": "Picnic",
+        "aired": "May 5, 2024",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 12,
+        "title": "Travel",
+        "aired": "Aug 5, 2024",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 13,
+        "title": "School Days",
+        "aired": "Sep 5, 2024",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 14,
+        "title": "Halloween",
+        "aired": "Oct 5, 2024",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 15,
+        "title": "Snow Play",
+        "aired": "Nov 5, 2024",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 16,
+        "title": "Happy Holidays",
+        "aired": "Dec 5, 2024",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 17,
+        "title": "New Year",
+        "aired": "Dec 27, 2024",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 18,
+        "title": "Happy Birthday",
+        "aired": "Feb 5, 2025",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 19,
+        "title": "Cherry Blossoms",
+        "aired": "Mar 5, 2025",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 20,
+        "title": "Happy Easter",
+        "aired": "Apr 5, 2025",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 21,
+        "title": "Koinobori",
+        "aired": "May 5, 2025",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 22,
+        "title": "Teru Teru Bozu",
+        "aired": "Jun 5, 2025",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 23,
+        "title": "Let's Go! Harvest Festival",
+        "aired": "Oct 5, 2025",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 24,
+        "title": "Let's Go! Carnival",
+        "aired": "Nov 5, 2025",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 25,
+        "title": "Let's Go! Cafe",
+        "aired": "Dec 5, 2025",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 26,
+        "title": "Let's Go! Piano Concert",
+        "aired": "Dec 22, 2025",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 27,
+        "title": "Let's Go Bowling!",
+        "aired": "Feb 5, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 28,
+        "title": "Let's Go! Sushi Restaurant",
+        "aired": "Mar 5, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 29,
+        "title": "Let's Go! The Duckling",
+        "aired": "Apr 3, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 30,
+        "title": "Let's Go! The Confectionery Shop",
+        "aired": "May 5, 2026",
+        "filler": false,
+        "recap": false
+      }
+    ]
+  },
+  "anilist": {
+    "id": 159454,
+    "banner_image": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159454-1ODdCzXUSyLK.jpg",
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159454-I5i5E5kXDsEY.png"
+  },
+  "synopsis_tr": "Cartoon Network Japonya, \"Peynir Günü\"nü (Japonya'da 11 Kasım) kutlamak için, orijinalin hızlı mizahını sevimli, \"pop\" bir dünya görüşüyle ​​birleştiren Tom ve Jerry'nin anime uyarlamasını yayınladı. Çifte, klasik çizgi filmdeki yinelenen bir karakter olan, bebek bezi giyen Tuffy Mouse da katılıyor.(Kaynak: Crunchyroll)"
+}

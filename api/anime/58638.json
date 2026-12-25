@@ -1,0 +1,68 @@
+{
+  "turkanime": {
+    "isim": "Ito wo Yoru",
+    "slug": "ito-wo-yoru",
+    "episodes": []
+  },
+  "jikan": {
+    "mal_id": 58638,
+    "image_url": "https://cdn.myanimelist.net/images/anime/1231/150113.jpg",
+    "trailer_id": null,
+    "title": "Ito wo Yoru",
+    "title_english": null,
+    "type": "OVA",
+    "source": "Manga",
+    "status": "Finished Airing",
+    "episodes": 2,
+    "year": 2024,
+    "season": "summer",
+    "airing": false,
+    "aired": {
+      "from": "2024-07-19T00:00:00+00:00",
+      "to": "2024-09-27T00:00:00+00:00"
+    },
+    "duration": "19 min. per ep.",
+    "rating": "Rx - Hentai",
+    "score": 5.65,
+    "popularity": 11610,
+    "synopsis": "A schoolgirl track and field athlete takes shelter from the rain at a lonely and secluded bus stop. Shortly after, a student otaku arrives at the same stop to seek shelter from the rain as well. As they talk, their dark desires show themselves and they both satisfy each other sexually.(Source: TMDB)",
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      2530
+    ],
+    "relations": [
+      {
+        "relation": "Adaptation",
+        "entries": [
+          169183
+        ]
+      }
+    ],
+    "episode_list": [
+      {
+        "episode_number": 1,
+        "title": "Katatsumuri",
+        "aired": "Jul 19, 2024",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 2,
+        "title": "On a Rainy Night / Summer",
+        "aired": "Sep 27, 2024",
+        "filler": false,
+        "recap": false
+      }
+    ]
+  },
+  "anilist": {
+    "id": 176907,
+    "banner_image": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx176907-YzsMqplVkGQ3.jpg"
+  },
+  "synopsis_tr": "Kız öğrenci bir atletizm sporcusu, yalnız ve tenha bir otobüs durağında yağmurdan sığınır. Kısa bir süre sonra bir öğrenci otaku da yağmurdan korunmak için aynı durağa gelir. Konuştukça karanlık arzuları kendini gösterir ve ikisi de cinsel açıdan birbirlerini tatmin ederler.(Kaynak: TMDB)"
+}
