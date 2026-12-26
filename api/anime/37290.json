@@ -1,0 +1,147 @@
+{
+  "turkanime": {
+    "isim": "Ani x Para: Anata no Hero wa Dare desu ka",
+    "slug": "ani-x-para-anata-no-hero-wa-dare-desu-ka",
+    "episodes": []
+  },
+  "jikan": {
+    "mal_id": 37290,
+    "image_url": "https://cdn.myanimelist.net/images/anime/1336/102231.jpg",
+    "trailer_id": null,
+    "title": "Ani x Para: Anata no Hero wa Dare desu ka",
+    "title_english": "Animation × Paralympic: Who Is Your Hero?",
+    "type": "TV Special",
+    "source": "Original",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2017,
+    "season": "fall",
+    "airing": true,
+    "aired": {
+      "from": "2017-11-10T00:00:00+00:00",
+      "to": null
+    },
+    "duration": "5 min.",
+    "rating": "G - All Ages",
+    "score": 6.51,
+    "popularity": 12810,
+    "synopsis": "NHK specials on parasports. The first episode covers blind soccer, with character designs by Yoichi Takahashi (from theCaptain Tsubasafame). And the second episode covers a female sprinter with a prosthetic leg, with character designs by Eisaku Kubonouchi (from theHungry Days: Aoharu ka yo.fame). The specials featured interviews, coverage of the Paralympics, and an animated segment. This MAL entry will cover only the animated segment.",
+    "genres": [
+      30
+    ],
+    "themes": [
+      56
+    ],
+    "demographics": [],
+    "studios": [
+      22,
+      36,
+      73,
+      118,
+      276,
+      1258
+    ],
+    "relations": [
+      {
+        "relation": "Character",
+        "entries": [
+          3545,
+          27663,
+          35789
+        ]
+      }
+    ],
+    "episode_list": [
+      {
+        "episode_number": 1,
+        "title": "Football 5-a-Side",
+        "aired": "Nov 10, 2017",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 2,
+        "title": "Para Athletics",
+        "aired": "Nov 10, 2017",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 3,
+        "title": "Wheelchair Tennis",
+        "aired": "Aug 25, 2018",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 4,
+        "title": "Goalball",
+        "aired": "Nov 17, 2018",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 5,
+        "title": "Wheelchair Rugby",
+        "aired": "Dec 15, 2018",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 6,
+        "title": "Paralympic Judo",
+        "aired": "Mar 3, 2019",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 7,
+        "title": "Para-cycling",
+        "aired": "Jul 20, 2019",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 8,
+        "title": "Para Badminton",
+        "aired": "Nov 12, 2019",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 9,
+        "title": "Boccia",
+        "aired": "Mar 30, 2020",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 10,
+        "title": "Vision Impaired Marathon",
+        "aired": "Mar 31, 2020",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 11,
+        "title": "Wheelchair Basketball",
+        "aired": "Oct 18, 2020",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 12,
+        "title": "Para Table Tennis",
+        "aired": "Apr 25, 2021",
+        "filler": false,
+        "recap": false
+      }
+    ]
+  },
+  "anilist": {
+    "id": 110694,
+    "banner_image": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b110694-h0RmA1JtT14f.jpg"
+  },
+  "synopsis_tr": "NHK'nın parasporları konusunda özel ürünleri. İlk bölüm, Yoichi Takahashi'nin (Kaptan Tsubasafame'den) karakter tasarımlarıyla kör futbolu konu alıyor. İkinci bölümde ise karakter tasarımları Eisaku Kubonouchi'ye ait (Aç Günler: Aoharu ka yo.fame'den) protez bacaklı bir kadın kısa mesafe koşucusu anlatılıyor. Özel programlarda röportajlar, Paralimpik Oyunları ile ilgili haberler ve animasyonlu bir bölüm yer alıyordu. Bu MAL girişi yalnızca animasyonlu segmenti kapsayacaktır."
+}

@@ -1,0 +1,73 @@
+{
+  "turkanime": {
+    "isim": "Huowang",
+    "slug": "huowang",
+    "episodes": []
+  },
+  "jikan": {
+    "mal_id": 59637,
+    "image_url": "https://cdn.myanimelist.net/images/anime/1009/161523.jpg",
+    "trailer_id": "PzSUKOZtqrM",
+    "title": "Huowang",
+    "title_english": "Huo Wang",
+    "type": "ONA",
+    "source": "Web novel",
+    "status": "Currently Airing",
+    "episodes": 18,
+    "year": 2026,
+    "season": "fall",
+    "airing": true,
+    "aired": {
+      "from": "2026-12-05T00:00:00+00:00",
+      "to": null
+    },
+    "duration": "30 min. per ep.",
+    "rating": "R - 17+ (violence & profanity)",
+    "score": 7.05,
+    "popularity": 14284,
+    "synopsis": "High schooler Li Huowang is caught between two worlds. One, a bizarre realm teeming with specters, spirits, immortals, and gods. The other, an ordinary world hiding dark secrets. As those realities begin to blend, Li struggles to decipher what is real and what’s imagined. To defend the ones he loves, Li wields his pain and madness to protect both worlds from the impending darkness.(Source: Crunchyroll)",
+    "genres": [
+      1,
+      2,
+      10,
+      14
+    ],
+    "themes": [
+      13
+    ],
+    "demographics": [],
+    "studios": [
+      2586
+    ],
+    "relations": [],
+    "episode_list": [
+      {
+        "episode_number": 1,
+        "title": "Blaze Li",
+        "aired": "Dec 5, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 2,
+        "title": "Danyang Zi",
+        "aired": "Dec 5, 2026",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 3,
+        "title": "Living Towards Death",
+        "aired": "Dec 5, 2026",
+        "filler": false,
+        "recap": false
+      }
+    ]
+  },
+  "anilist": {
+    "id": 205907,
+    "banner_image": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205907-kwoIib8HTf1r.jpg"
+  },
+  "synopsis_tr": "Lise öğrencisi Li Huowang iki dünya arasında kalır. Birincisi; hayaletler, ruhlar, ölümsüzler ve tanrılarla dolu tuhaf bir diyar. Diğeri ise karanlık sırları saklayan sıradan bir dünya. Bu gerçekler birbirine karışmaya başladıkça Li, neyin gerçek, neyin hayal olduğunu çözmekte zorlanır. Li, sevdiklerini korumak için acısını ve deliliğini kullanarak her iki dünyayı da yaklaşmakta olan karanlıktan korur.(Kaynak: Crunchyroll)"
+}
