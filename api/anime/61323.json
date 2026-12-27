@@ -12,19 +12,19 @@
     "title_english": "Blue Box Season 2",
     "type": "TV",
     "source": "Manga",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "airing": true,
+    "airing": false,
     "aired": {
       "from": "2026-10-04T00:00:00+00:00",
       "to": null
     },
     "duration": "23 min. per ep.",
     "rating": "PG-13 - Teens 13 or older",
-    "score": 8.29,
-    "popularity": 2207,
+    "score": 8.35,
+    "popularity": 2200,
     "synopsis": "Second season ofAo no Hako.",
     "genres": [
       22,

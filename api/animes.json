@@ -111925,7 +111925,7 @@
     "year": 2021,
     "season": "spring",
     "score": 7.85,
-    "popularity": 6351,
+    "popularity": 6352,
     "genres": [
       1,
       2,
@@ -114889,6 +114889,34 @@
     ],
     "studios": [
       28
+    ]
+  },
+  {
+    "mal_id": 48956,
+    "anilist_id": 134107,
+    "title": "Wu Shang Shen Di 2nd Season",
+    "title_english": "Supreme God Emperor Season 2",
+    "slug": "wu-shang-shen-di-2nd-season",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx134107-oJ9eQNwxM5fg.jpg",
+    "type": "ONA",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2021,
+    "season": "spring",
+    "score": 7.22,
+    "popularity": 10945,
+    "genres": [
+      1,
+      2,
+      10
+    ],
+    "themes": [
+      13,
+      17
+    ],
+    "demographics": [],
+    "studios": [
+      2042
     ]
   },
   {
@@ -121925,7 +121953,7 @@
     "year": 2023,
     "season": "spring",
     "score": 7.73,
-    "popularity": 10074,
+    "popularity": 10077,
     "genres": [
       1,
       2,
@@ -123364,7 +123392,7 @@
     "year": 2023,
     "season": "spring",
     "score": 8.02,
-    "popularity": 8266,
+    "popularity": 8269,
     "genres": [
       1,
       2,
@@ -124684,8 +124712,8 @@
     "episodes": 13,
     "year": 2026,
     "season": "fall",
-    "score": 6.71,
-    "popularity": 3083,
+    "score": 6.7,
+    "popularity": 3080,
     "genres": [
       4,
       7,
@@ -131191,8 +131219,8 @@
     "episodes": 4,
     "year": 2023,
     "season": "summer",
-    "score": 6.17,
-    "popularity": 11088,
+    "score": 6.16,
+    "popularity": 11092,
     "genres": [
       12
     ],
@@ -131601,7 +131629,7 @@
     "year": 2023,
     "season": "summer",
     "score": 8.48,
-    "popularity": 6564,
+    "popularity": 6563,
     "genres": [
       1,
       2,
@@ -132812,7 +132840,7 @@
     "year": 2023,
     "season": "fall",
     "score": 8.33,
-    "popularity": 8718,
+    "popularity": 8722,
     "genres": [
       1,
       2,
@@ -138791,6 +138819,29 @@
     ]
   },
   {
+    "mal_id": 59118,
+    "anilist_id": 177707,
+    "title": "Reginetta-san no Bouken",
+    "title_english": null,
+    "slug": "reginetta-san-no-bouken",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177707-v3mFU4F2mJkI.png",
+    "type": "OVA",
+    "status": "Finished Airing",
+    "episodes": 2,
+    "year": 2024,
+    "season": "summer",
+    "score": 5.74,
+    "popularity": 12154,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      767
+    ]
+  },
+  {
     "mal_id": 59130,
     "anilist_id": 178433,
     "title": "Isekai Mokushiroku Mynoghra: Hametsu no Bunmei de Hajimeru Sekai Seifuku",
@@ -139334,7 +139385,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.08,
-    "popularity": 5176,
+    "popularity": 5173,
     "genres": [
       2,
       10
@@ -139883,8 +139934,8 @@
     "episodes": null,
     "year": 2024,
     "season": "fall",
-    "score": 7.61,
-    "popularity": 7891,
+    "score": 7.6,
+    "popularity": 7893,
     "genres": [
       12
     ],
@@ -140831,8 +140882,8 @@
     "episodes": 18,
     "year": 2026,
     "season": "fall",
-    "score": 7.05,
-    "popularity": 14284,
+    "score": 7.12,
+    "popularity": 14171,
     "genres": [
       1,
       2,
@@ -141284,8 +141335,8 @@
     "episodes": 4,
     "year": 2024,
     "season": "fall",
-    "score": 5.8,
-    "popularity": 11346,
+    "score": 5.81,
+    "popularity": 11345,
     "genres": [
       12
     ],
@@ -141462,8 +141513,8 @@
     "episodes": 3,
     "year": 2024,
     "season": "fall",
-    "score": 6.71,
-    "popularity": 10383,
+    "score": 6.72,
+    "popularity": 10327,
     "genres": [
       12
     ],
@@ -143238,8 +143289,8 @@
     "episodes": 8,
     "year": 2026,
     "season": "fall",
-    "score": 7.08,
-    "popularity": 8292,
+    "score": 7.13,
+    "popularity": 8235,
     "genres": [
       10
     ],
@@ -143888,7 +143939,7 @@
     "year": 2025,
     "season": "spring",
     "score": 7.59,
-    "popularity": 8396,
+    "popularity": 8399,
     "genres": [
       36
     ],
@@ -144494,8 +144545,8 @@
     "episodes": 19,
     "year": 2025,
     "season": "spring",
-    "score": 6.46,
-    "popularity": 9408,
+    "score": 6.45,
+    "popularity": 9411,
     "genres": [
       1,
       2,
@@ -144922,7 +144973,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.74,
-    "popularity": 3754,
+    "popularity": 3738,
     "genres": [
       1,
       24
@@ -145487,8 +145538,8 @@
     "episodes": 23,
     "year": 2026,
     "season": "fall",
-    "score": 6.2,
-    "popularity": 6642,
+    "score": 6.19,
+    "popularity": 6640,
     "genres": [
       1,
       2,
@@ -146212,12 +146263,12 @@
     "slug": "ao-no-hako-season-2",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189123-0secXELIhkIW.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 8.29,
-    "popularity": 2207,
+    "score": 8.35,
+    "popularity": 2200,
     "genres": [
       22,
       30
@@ -146347,6 +146398,29 @@
     ]
   },
   {
+    "mal_id": 61353,
+    "anilist_id": 185779,
+    "title": "Hametsu no Yuuwaku",
+    "title_english": null,
+    "slug": "hametsu-no-yuuwaku",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185779-uzQoDrD3Sy6r.png",
+    "type": "OVA",
+    "status": "Finished Airing",
+    "episodes": 2,
+    "year": 2025,
+    "season": "winter",
+    "score": 6.19,
+    "popularity": 12638,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      2014
+    ]
+  },
+  {
     "mal_id": 61359,
     "anilist_id": 189565,
     "title": "Osananajimi to wa Love Comedy ni Naranai",
@@ -146468,7 +146542,7 @@
     "year": 2026,
     "season": "winter",
     "score": 8.99,
-    "popularity": 1091,
+    "popularity": 1089,
     "genres": [
       1,
       2,
@@ -146712,12 +146786,12 @@
     "slug": "seitokai-ni-mo-ana-wa-aru",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191656-xFHtxM8SUTdU.png",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 7.85,
-    "popularity": 2312,
+    "score": 8.07,
+    "popularity": 2279,
     "genres": [
       4,
       9
@@ -147728,6 +147802,29 @@
     ]
   },
   {
+    "mal_id": 61935,
+    "anilist_id": 195068,
+    "title": "Pure Pure Pero Pero Princess",
+    "title_english": null,
+    "slug": "pure-pure-pero-pero-princess",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195068-LOr1MKlDtH4Y.png",
+    "type": "OVA",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2025,
+    "season": "summer",
+    "score": 6.73,
+    "popularity": 12388,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      2454
+    ]
+  },
+  {
     "mal_id": 61942,
     "anilist_id": 195322,
     "title": "Vigilante: Boku no Hero Academia Illegals 2nd Season",
@@ -147789,12 +147886,12 @@
     "slug": "black-clover-2nd-season",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx195604-tSZcfKbVqSEG.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 13,
     "year": 2026,
     "season": "fall",
-    "score": 8.9,
-    "popularity": 1431,
+    "score": 8.93,
+    "popularity": 1420,
     "genres": [
       1,
       10
@@ -148790,8 +148887,8 @@
     "episodes": 1,
     "year": 2025,
     "season": "summer",
-    "score": 6.53,
-    "popularity": 11056,
+    "score": 6.54,
+    "popularity": 11081,
     "genres": [
       2,
       10
@@ -149047,6 +149144,29 @@
     ]
   },
   {
+    "mal_id": 62353,
+    "anilist_id": 196116,
+    "title": "Nagachichi Nagai-san The Animation",
+    "title_english": null,
+    "slug": "nagachichi-nagai-san-the-animation",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196116-3bli0EwyZlBM.png",
+    "type": "OVA",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2025,
+    "season": "fall",
+    "score": 6.39,
+    "popularity": 12482,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      541
+    ]
+  },
+  {
     "mal_id": 62378,
     "anilist_id": 198117,
     "title": "Ganglion",
@@ -149229,8 +149349,8 @@
     "episodes": null,
     "year": 2025,
     "season": "fall",
-    "score": 7.3,
-    "popularity": 10652,
+    "score": 7.31,
+    "popularity": 10650,
     "genres": [
       12
     ],
@@ -149591,12 +149711,12 @@
     "slug": "zombie-sagashitemasu",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199007-qxUDe3KA6AGI.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 6.58,
-    "popularity": 5356,
+    "score": 6.83,
+    "popularity": 5307,
     "genres": [
       2
     ],
@@ -149733,8 +149853,8 @@
     "episodes": 13,
     "year": 2026,
     "season": "fall",
-    "score": 6.83,
-    "popularity": 7990,
+    "score": 6.82,
+    "popularity": 7967,
     "genres": [
       1,
       8
@@ -150921,7 +151041,7 @@
     "year": 2026,
     "season": "winter",
     "score": 7.68,
-    "popularity": 7538,
+    "popularity": 7542,
     "genres": [
       1,
       7
@@ -150949,7 +151069,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.08,
-    "popularity": 6104,
+    "popularity": 6086,
     "genres": [
       1,
       2,
@@ -150999,12 +151119,12 @@
     "slug": "kyoufu-collector",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203473-pzyaqV432Qko.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 5.46,
-    "popularity": 7795,
+    "score": 5.79,
+    "popularity": 7738,
     "genres": [
       14,
       7,
@@ -151056,8 +151176,8 @@
     "episodes": null,
     "year": 2026,
     "season": "winter",
-    "score": 7.57,
-    "popularity": 11909,
+    "score": 7.58,
+    "popularity": 11907,
     "genres": [
       12
     ],
@@ -151130,8 +151250,8 @@
     "episodes": 10,
     "year": 2026,
     "season": "fall",
-    "score": 6.62,
-    "popularity": 4292,
+    "score": 6.61,
+    "popularity": 4290,
     "genres": [
       1,
       22,
@@ -151244,7 +151364,7 @@
     "episodes": 25,
     "year": 2025,
     "season": "fall",
-    "score": 6.86,
+    "score": 6.85,
     "popularity": 16198,
     "genres": [
       4
@@ -151269,8 +151389,8 @@
     "episodes": 1,
     "year": 2026,
     "season": "fall",
-    "score": 6.5,
-    "popularity": 9616,
+    "score": 6.49,
+    "popularity": 9612,
     "genres": [
       4,
       24
@@ -151386,7 +151506,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.46,
-    "popularity": 4185,
+    "popularity": 4165,
     "genres": [
       10,
       22
@@ -151646,8 +151766,8 @@
     "episodes": null,
     "year": 2026,
     "season": "spring",
-    "score": 6.13,
-    "popularity": 13762,
+    "score": 6.14,
+    "popularity": 13758,
     "genres": [],
     "themes": [
       60,
@@ -151700,7 +151820,7 @@
     "year": 2026,
     "season": "fall",
     "score": 8.05,
-    "popularity": 3342,
+    "popularity": 3341,
     "genres": [
       1,
       2,
@@ -151806,7 +151926,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.3,
-    "popularity": 3486,
+    "popularity": 3477,
     "genres": [
       10
     ],
@@ -152554,7 +152674,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.4,
-    "popularity": 6896,
+    "popularity": 6887,
     "genres": [
       2,
       10,
@@ -152798,8 +152918,8 @@
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 5.45,
-    "popularity": 10898,
+    "score": 5.46,
+    "popularity": 10891,
     "genres": [
       10
     ],
@@ -152953,8 +153073,8 @@
     "episodes": null,
     "year": 2026,
     "season": "spring",
-    "score": 7.49,
-    "popularity": 11966,
+    "score": 7.5,
+    "popularity": 11962,
     "genres": [
       12
     ],
@@ -153292,7 +153412,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.55,
-    "popularity": 6868,
+    "popularity": 6859,
     "genres": [
       4
     ],
@@ -153549,12 +153669,12 @@
     "slug": "yozakura-san-chi-no-daisakusen-2nd-season-part-2",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213657-ORNXVEBCjXaz.jpg",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 7.46,
-    "popularity": 5290,
+    "score": 7.43,
+    "popularity": 5276,
     "genres": [
       1,
       4
@@ -153575,12 +153695,12 @@
     "slug": "diamond-no-ace-act-ii-second-season-part-2",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213658-D3BPJaqawLxS.png",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 8.0,
-    "popularity": 6866,
+    "score": 7.98,
+    "popularity": 6857,
     "genres": [
       30
     ],
@@ -153785,7 +153905,7 @@
     "year": 2026,
     "season": "summer",
     "score": 7.24,
-    "popularity": 9955,
+    "popularity": 9949,
     "genres": [
       4
     ],
@@ -153966,8 +154086,8 @@
     "episodes": null,
     "year": null,
     "season": null,
-    "score": 6.45,
-    "popularity": 8013,
+    "score": 6.38,
+    "popularity": 7943,
     "genres": [
       37
     ],
@@ -153977,6 +154097,39 @@
     "demographics": [],
     "studios": [
       3417
+    ]
+  },
+  {
+    "mal_id": 65323,
+    "anilist_id": 219548,
+    "title": "Spirit Circle",
+    "title_english": "Spirit Circle",
+    "slug": "spirit-circle",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219548-VaPHiy1b7U2X.jpg",
+    "type": "TV",
+    "status": "Currently Airing",
+    "episodes": 18,
+    "year": 2027,
+    "season": "winter",
+    "score": null,
+    "popularity": 6371,
+    "genres": [
+      1,
+      2,
+      4,
+      8,
+      22,
+      37
+    ],
+    "themes": [
+      72
+    ],
+    "demographics": [
+      42
+    ],
+    "studios": [
+      2829,
+      3083
     ]
   },
   {
