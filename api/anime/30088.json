@@ -1,0 +1,127 @@
+{
+  "turkanime": {
+    "isim": "Ryoutei no Aji",
+    "slug": "ryoutei-no-aji",
+    "episodes": []
+  },
+  "jikan": {
+    "mal_id": 30088,
+    "image_url": "https://cdn.myanimelist.net/images/anime/12/72084.jpg",
+    "trailer_id": "rDotuwoX_uk",
+    "title": "Ryoutei no Aji",
+    "title_english": "RYOTEI-NO-AJI",
+    "type": "CM",
+    "source": "Original",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2014,
+    "season": "winter",
+    "airing": true,
+    "aired": {
+      "from": "2014-03-28T00:00:00+00:00",
+      "to": null
+    },
+    "duration": "1 min.",
+    "rating": "G - All Ages",
+    "score": 6.77,
+    "popularity": 12260,
+    "synopsis": "Short stories capturing the bittersweet and tender moments of everyday family life, made for Marukome Co., Ltd. a miso soup paste manufacturer.",
+    "genres": [
+      36
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      22,
+      28,
+      73,
+      229,
+      290,
+      444,
+      1033,
+      1936,
+      2299,
+      2424,
+      2754
+    ],
+    "relations": [],
+    "episode_list": [
+      {
+        "episode_number": 1,
+        "title": "Mother and Son",
+        "aired": "May 13, 2014",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 2,
+        "title": "Working away from Home",
+        "aired": "Oct 2, 2014",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 3,
+        "title": "A Midnight Snack",
+        "aired": "Feb 18, 2015",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 4,
+        "title": "Coming to Tokyo",
+        "aired": "Apr 5, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 5,
+        "title": "Being a mother",
+        "aired": "Mar 30, 2017",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 6,
+        "title": "Miso Soup",
+        "aired": "May 15, 2018",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 7,
+        "title": "Home Sick Together",
+        "aired": "Mar 5, 2019",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 8,
+        "title": "Together Forever",
+        "aired": "Jan 23, 2020",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 9,
+        "title": "Look after yourself",
+        "aired": "Jan 6, 2021",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 14,
+        "title": "My Grandmother's Story",
+        "aired": "Jan 17, 2026",
+        "filler": false,
+        "recap": false
+      }
+    ]
+  },
+  "anilist": {
+    "id": 102763,
+    "banner_image": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx102763-HM9mNUiJrz44.jpg"
+  },
+  "synopsis_tr": "Miso çorba ezmesi üreticisi Marukome Co., Ltd. için hazırlanmış, günlük aile yaşamının acı tatlı ve hassas anlarını yakalayan kısa öyküler."
+}

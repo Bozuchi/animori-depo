@@ -88,5 +88,12 @@
     "id": 9824,
     "banner_image": null,
     "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/9824.jpg"
+  },
+  "tmdb": {
+    "id": 578374,
+    "type": "movie",
+    "season": 1,
+    "episode_offset": 0,
+    "name": "Pharmacist from Hell"
   }
 }

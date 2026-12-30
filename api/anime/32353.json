@@ -1,0 +1,790 @@
+{
+  "turkanime": {
+    "isim": "Bonobono (TV 2016)",
+    "slug": "bonobono-tv-2016",
+    "episodes": []
+  },
+  "jikan": {
+    "mal_id": 32353,
+    "image_url": "https://cdn.myanimelist.net/images/anime/1686/149949.jpg",
+    "trailer_id": "seYMK1m4wsY",
+    "title": "Bonobono (TV 2016)",
+    "title_english": "Bono Bono",
+    "type": "TV",
+    "source": "4-koma manga",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2016,
+    "season": "spring",
+    "airing": true,
+    "aired": {
+      "from": "2016-04-02T00:00:00+00:00",
+      "to": null
+    },
+    "duration": "5 min.",
+    "rating": "G - All Ages",
+    "score": 6.43,
+    "popularity": 10438,
+    "synopsis": "Based on the original comic BONO BONO by Mikio Igarashi that has seen over 9,000,000 total copies printed, this is the definitive animated version of the emotionally soothing character-driven series that will make you ask yourself the philosophical question, \"What are living things?\" while laughing at heartwarming gags and being entertained by the interactions of amusing forest friends Bonobono the young sea otter, Chipmunk, Fishing Cat, and more.Enjoy the easygoing days and minor misadventures of Bonobono and his friends!(Source: Fuji Creative)",
+    "genres": [
+      4
+    ],
+    "themes": [
+      51
+    ],
+    "demographics": [],
+    "studios": [
+      191
+    ],
+    "relations": [
+      {
+        "relation": "Adaptation",
+        "entries": [
+          96345,
+          110565
+        ]
+      },
+      {
+        "relation": "Alternative Version",
+        "entries": [
+          4286
+        ]
+      },
+      {
+        "relation": "Other",
+        "entries": [
+          36964
+        ]
+      }
+    ],
+    "episode_list": [
+      {
+        "episode_number": 1,
+        "title": "The Sea Is a Place to Play Alone",
+        "aired": "Apr 2, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 2,
+        "title": "My Tooth Hurts, It Really Hurts",
+        "aired": "Apr 9, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 3,
+        "title": "I Want to Climb a Tree",
+        "aired": "Apr 23, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 4,
+        "title": "Where's Prairie Dog?",
+        "aired": "Apr 30, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 5,
+        "title": "Dreams Are Strange",
+        "aired": "May 7, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 6,
+        "title": "Raccoon Has Made Up His Mind",
+        "aired": "May 14, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 7,
+        "title": "I Got My Own Island",
+        "aired": "May 21, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 8,
+        "title": "My Dad's and My House",
+        "aired": "May 28, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 9,
+        "title": "Chewingyo with Everyone",
+        "aired": "Jun 4, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 10,
+        "title": "How Does a Cold Get Better?",
+        "aired": "Jun 11, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 11,
+        "title": "I'm Staying Home by Myself Today",
+        "aired": "Jun 18, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 12,
+        "title": "Something Valuable Has Been Stolen",
+        "aired": "Jun 25, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 13,
+        "title": "Scary Ideas Are Scary",
+        "aired": "Jul 1, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 14,
+        "title": "My Rock Broke",
+        "aired": "Jul 9, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 15,
+        "title": "Sometimes I Feel Lonely",
+        "aired": "Jul 16, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 16,
+        "title": "I Walk a Lot",
+        "aired": "Jul 13, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 17,
+        "title": "Chipmunk's Sisters",
+        "aired": "Jul 30, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 18,
+        "title": "What We Think Is Fun To Do",
+        "aired": "Aug 6, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 19,
+        "title": "The Sights Inside Me",
+        "aired": "Aug 13, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 20,
+        "title": "Fishing Cat at Play",
+        "aired": "Aug 30, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 21,
+        "title": "Chipmunk's Duel",
+        "aired": "Aug 27, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 22,
+        "title": "What I Once Had",
+        "aired": "Sep 3, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 23,
+        "title": "Fenny Goes Aaah",
+        "aired": "Sep 10, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 24,
+        "title": "The Big Rock of the Rock Tree",
+        "aired": "Sep 17, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 25,
+        "title": "What the Clouds Bring",
+        "aired": "Sep 24, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 26,
+        "title": "Sis is Back",
+        "aired": "Oct 1, 2016",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 27,
+        "title": "About Bats",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 28,
+        "title": "Fishing Cat Has Fun",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 29,
+        "title": "Is Badger Strange?",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 30,
+        "title": "Let's Walk the Path",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 31,
+        "title": "Chipmunk Finds the Culprit",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 32,
+        "title": "Has It Really Been Fun, Lately?",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 33,
+        "title": "Dad Likes to Go On Journeys",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 34,
+        "title": "I Can't Catch Fish",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 35,
+        "title": "I Want to See a Landslide",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 36,
+        "title": "Sis's Errand",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 37,
+        "title": "How Do I Become Self-Reliant?",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 38,
+        "title": "What Chipmunk Learned",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 39,
+        "title": "Let's Play at Divine Punishment",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 40,
+        "title": "I Want to Meet My Twin",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 41,
+        "title": "It's a Secret to Kids",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 42,
+        "title": "Let's Sow Seeds with Chipmunk",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 43,
+        "title": "A Sprout Appeared!",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 44,
+        "title": "A Boring Story",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 45,
+        "title": "What's a Hobby?",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 46,
+        "title": "Dad's Friend",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 47,
+        "title": "Fishing Cat is Gone",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 48,
+        "title": "Find Fishing Cat",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 49,
+        "title": "I Like Walks",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 50,
+        "title": "Sis Has a Problem",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 51,
+        "title": "Raccoon is Bored",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 52,
+        "title": "Let's Go Meet a Twin",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 53,
+        "title": "The Day Fishing Cat Came",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 54,
+        "title": "Something Terrible Will Happen",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 55,
+        "title": "Something Terrible Will Happen",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 56,
+        "title": "Fenny's turned delinquent",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 57,
+        "title": "Did Someone Throw This Away?",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 58,
+        "title": "Everybody Sleeps Outside",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 59,
+        "title": "Waterfalls Are Amazing",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 60,
+        "title": "It's Tough Being a Father",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 61,
+        "title": "Raccoon Looks for a House",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 62,
+        "title": "Let's Go See a Paw",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 63,
+        "title": "Holes Start Appearing",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 64,
+        "title": "Let's Play with Baby Bear",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 65,
+        "title": "About the Kirokiro Bug",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 66,
+        "title": "Raccoon Makes Up His Mind Again",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 67,
+        "title": "Everybody's a Weird Creature",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 68,
+        "title": "Yeah, It's Summer",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 69,
+        "title": "The Boss is Here",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 70,
+        "title": "I Caught a Fish",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 71,
+        "title": "A Super-Funny Story",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 72,
+        "title": "A Ghost Appeared!",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 73,
+        "title": "Let's Think of a New Game",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 74,
+        "title": "About Poposu",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 75,
+        "title": "I Go on a Journey",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 76,
+        "title": "Chipmunk's Rival",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 77,
+        "title": "Ear Cleaning is Fun",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 78,
+        "title": "Let's be Friends With the Wind",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 79,
+        "title": "What You Need and What You Don't Need",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 80,
+        "title": "This Isn't Good!",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 81,
+        "title": "Untitled",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 82,
+        "title": "Chipmunk Is a Great Detective",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 83,
+        "title": "Let's Try Cooking",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 84,
+        "title": "The Stomachache",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 85,
+        "title": "The Mountain Where a Monster Lives",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 86,
+        "title": "Raccoon Lost",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 87,
+        "title": "Raccoon and Akaka",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 88,
+        "title": "Big Sis Won't Leave",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 89,
+        "title": "Why Do We Smack Into Each Other?",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 90,
+        "title": "Songs Don't Stop",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 91,
+        "title": "The Happy Ladybug",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 92,
+        "title": "Yamabii's Face",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 93,
+        "title": "The Secret of the Putaway Man",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 94,
+        "title": "I still couldn't swim yet",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 95,
+        "title": "A Big Noise!",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 96,
+        "title": "There's a Fish",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 97,
+        "title": "The Phantom Leaf",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 98,
+        "title": "Find Big Sis Shouu!",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 99,
+        "title": "About UMA",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 100,
+        "title": "Can You Tell What I'm Thinking?",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 101,
+        "title": "Chipmunk Hates Bugs",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      },
+      {
+        "episode_number": 102,
+        "title": "If I Gained Weight",
+        "aired": "N/A",
+        "filler": false,
+        "recap": false
+      }
+    ]
+  },
+  "anilist": {
+    "id": 21552,
+    "banner_image": null,
+    "poster_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b21552-MKlX4WRvlfjp.png"
+  },
+  "tmdb": {
+    "id": 66569,
+    "type": "tv",
+    "season": 2,
+    "episode_offset": 0,
+    "name": "Bonobono"
+  },
+  "synopsis_tr": "Mikio Igarashi'nin toplam 9.000.000'den fazla kopyası basılan orijinal çizgi romanı BONO BONO'ya dayanan bu, duygusal açıdan rahatlatıcı karakter odaklı serinin kendinize şu felsefi soruyu sormanızı sağlayacak eksiksiz animasyonlu versiyonudur: \"Canlılar nelerdir?\" İçinizi ısıtan şakalara gülerken ve eğlenceli orman arkadaşları Bonobono, genç deniz samuru, Sincap, Balıkçı Kedi ve daha fazlasının etkileşimleriyle eğlenirken. Bonobono ve arkadaşlarının rahat günlerinin ve küçük talihsizliklerinin tadını çıkarın!(Kaynak: Fuji Creative)"
+}

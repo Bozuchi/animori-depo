@@ -52277,6 +52277,39 @@
     ]
   },
   {
+    "mal_id": 30088,
+    "anilist_id": 102763,
+    "title": "Ryoutei no Aji",
+    "title_english": "RYOTEI-NO-AJI",
+    "slug": "ryoutei-no-aji",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx102763-HM9mNUiJrz44.jpg",
+    "type": "CM",
+    "status": "Currently Airing",
+    "episodes": 10,
+    "year": 2014,
+    "season": "winter",
+    "score": 6.77,
+    "popularity": 12260,
+    "genres": [
+      36
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      22,
+      28,
+      73,
+      229,
+      290,
+      444,
+      1033,
+      1936,
+      2299,
+      2424,
+      2754
+    ]
+  },
+  {
     "mal_id": 30091,
     "anilist_id": 21055,
     "title": "Chaos Dragon: Sekiryuu Seneki",
@@ -60832,6 +60865,31 @@
     ],
     "studios": [
       1437
+    ]
+  },
+  {
+    "mal_id": 32353,
+    "anilist_id": 21552,
+    "title": "Bonobono (TV 2016)",
+    "title_english": "Bono Bono",
+    "slug": "bonobono-tv-2016",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b21552-MKlX4WRvlfjp.png",
+    "type": "TV",
+    "status": "Currently Airing",
+    "episodes": 102,
+    "year": 2016,
+    "season": "spring",
+    "score": 6.43,
+    "popularity": 10438,
+    "genres": [
+      4
+    ],
+    "themes": [
+      51
+    ],
+    "demographics": [],
+    "studios": [
+      191
     ]
   },
   {
@@ -111925,7 +111983,7 @@
     "year": 2021,
     "season": "spring",
     "score": 7.85,
-    "popularity": 6352,
+    "popularity": 6353,
     "genres": [
       1,
       2,
@@ -121953,7 +122011,7 @@
     "year": 2023,
     "season": "spring",
     "score": 7.73,
-    "popularity": 10082,
+    "popularity": 10084,
     "genres": [
       1,
       2,
@@ -123392,7 +123450,7 @@
     "year": 2023,
     "season": "spring",
     "score": 8.02,
-    "popularity": 8268,
+    "popularity": 8263,
     "genres": [
       1,
       2,
@@ -124713,7 +124771,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.7,
-    "popularity": 3077,
+    "popularity": 3078,
     "genres": [
       4,
       7,
@@ -131629,7 +131687,7 @@
     "year": 2023,
     "season": "summer",
     "score": 8.48,
-    "popularity": 6564,
+    "popularity": 6562,
     "genres": [
       1,
       2,
@@ -132840,7 +132898,7 @@
     "year": 2023,
     "season": "fall",
     "score": 8.33,
-    "popularity": 8722,
+    "popularity": 8723,
     "genres": [
       1,
       2,
@@ -137452,8 +137510,8 @@
     "episodes": 2,
     "year": 2024,
     "season": "summer",
-    "score": 5.65,
-    "popularity": 11610,
+    "score": 5.66,
+    "popularity": 11618,
     "genres": [
       12
     ],
@@ -139160,6 +139218,29 @@
     ]
   },
   {
+    "mal_id": 59173,
+    "anilist_id": 178557,
+    "title": "Futsuma *jo Charlotte",
+    "title_english": null,
+    "slug": "futsuma-jo-charlotte",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178557-yjrjuYOOCCbs.png",
+    "type": "OVA",
+    "status": "Finished Airing",
+    "episodes": 2,
+    "year": 2024,
+    "season": "summer",
+    "score": 5.71,
+    "popularity": 12666,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      767
+    ]
+  },
+  {
     "mal_id": 59175,
     "anilist_id": 178729,
     "title": "Ooi! Tonbo 2nd Season",
@@ -139385,7 +139466,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.08,
-    "popularity": 5168,
+    "popularity": 5165,
     "genres": [
       2,
       10
@@ -143290,7 +143371,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.1,
-    "popularity": 8196,
+    "popularity": 8132,
     "genres": [
       10
     ],
@@ -143939,7 +144020,7 @@
     "year": 2025,
     "season": "spring",
     "score": 7.59,
-    "popularity": 8397,
+    "popularity": 8398,
     "genres": [
       36
     ],
@@ -144546,7 +144627,7 @@
     "year": 2025,
     "season": "spring",
     "score": 6.46,
-    "popularity": 9410,
+    "popularity": 9411,
     "genres": [
       1,
       2,
@@ -145538,8 +145619,8 @@
     "episodes": 23,
     "year": 2026,
     "season": "fall",
-    "score": 6.18,
-    "popularity": 6633,
+    "score": 6.17,
+    "popularity": 6631,
     "genres": [
       1,
       2,
@@ -147718,6 +147799,52 @@
     ],
     "studios": [
       56
+    ]
+  },
+  {
+    "mal_id": 61909,
+    "anilist_id": 192452,
+    "title": "Koushoku no Chuugi Kunoichi Botan",
+    "title_english": null,
+    "slug": "koushoku-no-chuugi-kunoichi-botan",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx192452-sPIuxMLvBMNT.png",
+    "type": "OVA",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2025,
+    "season": "summer",
+    "score": 6.09,
+    "popularity": 12972,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      2530
+    ]
+  },
+  {
+    "mal_id": 61910,
+    "anilist_id": 193707,
+    "title": "Mujin Eki The Animation",
+    "title_english": null,
+    "slug": "mujin-eki-the-animation",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx193707-kOyJ9fzeQPZC.png",
+    "type": "OVA",
+    "status": "Finished Airing",
+    "episodes": 2,
+    "year": 2025,
+    "season": "summer",
+    "score": 6.25,
+    "popularity": 12681,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      405
     ]
   },
   {
@@ -151069,7 +151196,7 @@
     "year": 2026,
     "season": "winter",
     "score": 7.69,
-    "popularity": 7545,
+    "popularity": 7543,
     "genres": [
       1,
       7
@@ -151097,7 +151224,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.05,
-    "popularity": 6065,
+    "popularity": 6055,
     "genres": [
       1,
       2,
@@ -151431,6 +151558,29 @@
     ],
     "studios": [
       1258
+    ]
+  },
+  {
+    "mal_id": 63158,
+    "anilist_id": 204463,
+    "title": "Hebi to Kumo",
+    "title_english": null,
+    "slug": "hebi-to-kumo",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204463-2QQfFwEZL77K.png",
+    "type": "OVA",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2026,
+    "season": "winter",
+    "score": 6.64,
+    "popularity": 12991,
+    "genres": [
+      12
+    ],
+    "themes": [],
+    "demographics": [],
+    "studios": [
+      2332
     ]
   },
   {
@@ -151847,8 +151997,8 @@
     "episodes": 1,
     "year": 2026,
     "season": "fall",
-    "score": 8.04,
-    "popularity": 3329,
+    "score": 8.03,
+    "popularity": 3328,
     "genres": [
       1,
       2,
@@ -151953,8 +152103,8 @@
     "episodes": 25,
     "year": 2026,
     "season": "fall",
-    "score": 7.3,
-    "popularity": 3461,
+    "score": 7.29,
+    "popularity": 3442,
     "genres": [
       10
     ],
@@ -152702,7 +152852,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.4,
-    "popularity": 6879,
+    "popularity": 6874,
     "genres": [
       2,
       10,
@@ -152942,12 +153092,12 @@
     "slug": "battle-spirits-re-zekkai-no-kuu",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187990-tNyQPmr9TkYi.png",
     "type": "TV",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 12,
     "year": 2026,
     "season": "fall",
-    "score": 5.47,
-    "popularity": 10877,
+    "score": 5.98,
+    "popularity": 10837,
     "genres": [
       10
     ],
@@ -153101,8 +153251,8 @@
     "episodes": null,
     "year": 2026,
     "season": "spring",
-    "score": 7.49,
-    "popularity": 11955,
+    "score": 7.5,
+    "popularity": 11946,
     "genres": [
       12
     ],
@@ -153200,8 +153350,8 @@
     "episodes": null,
     "year": 2026,
     "season": "spring",
-    "score": 7.3,
-    "popularity": 13026,
+    "score": 7.31,
+    "popularity": 13021,
     "genres": [
       12
     ],
@@ -153484,7 +153634,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.57,
-    "popularity": 6841,
+    "popularity": 6830,
     "genres": [
       4
     ],
@@ -153560,8 +153710,8 @@
     "episodes": null,
     "year": 2026,
     "season": "summer",
-    "score": 7.45,
-    "popularity": 12486,
+    "score": 7.46,
+    "popularity": 12472,
     "genres": [
       12
     ],
@@ -154000,7 +154150,7 @@
     "year": 2026,
     "season": "summer",
     "score": 7.23,
-    "popularity": 9933,
+    "popularity": 9917,
     "genres": [
       4
     ],
@@ -154206,8 +154356,8 @@
     "episodes": 18,
     "year": 2027,
     "season": "winter",
-    "score": 7.72,
-    "popularity": 5871,
+    "score": 7.74,
+    "popularity": 5736,
     "genres": [
       1,
       2,
