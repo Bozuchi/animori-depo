@@ -111983,7 +111983,7 @@
     "year": 2021,
     "season": "spring",
     "score": 7.85,
-    "popularity": 6356,
+    "popularity": 6357,
     "genres": [
       1,
       2,
@@ -122011,7 +122011,7 @@
     "year": 2023,
     "season": "spring",
     "score": 7.73,
-    "popularity": 10086,
+    "popularity": 10087,
     "genres": [
       1,
       2,
@@ -123450,7 +123450,7 @@
     "year": 2023,
     "season": "spring",
     "score": 8.02,
-    "popularity": 8264,
+    "popularity": 8261,
     "genres": [
       1,
       2,
@@ -131687,7 +131687,7 @@
     "year": 2023,
     "season": "summer",
     "score": 8.48,
-    "popularity": 6566,
+    "popularity": 6568,
     "genres": [
       1,
       2,
@@ -132898,7 +132898,7 @@
     "year": 2023,
     "season": "fall",
     "score": 8.33,
-    "popularity": 8723,
+    "popularity": 8722,
     "genres": [
       1,
       2,
@@ -139466,7 +139466,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.08,
-    "popularity": 5158,
+    "popularity": 5155,
     "genres": [
       2,
       10
@@ -140963,8 +140963,8 @@
     "episodes": 18,
     "year": 2026,
     "season": "fall",
-    "score": 7.13,
-    "popularity": 13956,
+    "score": 7.16,
+    "popularity": 13925,
     "genres": [
       1,
       2,
@@ -143370,8 +143370,8 @@
     "episodes": 8,
     "year": 2026,
     "season": "fall",
-    "score": 7.13,
-    "popularity": 8078,
+    "score": 7.1,
+    "popularity": 8024,
     "genres": [
       10
     ],
@@ -144019,8 +144019,8 @@
     "episodes": 40,
     "year": 2025,
     "season": "spring",
-    "score": 7.59,
-    "popularity": 8398,
+    "score": 7.6,
+    "popularity": 8401,
     "genres": [
       36
     ],
@@ -145619,8 +145619,8 @@
     "episodes": 23,
     "year": 2026,
     "season": "fall",
-    "score": 6.17,
-    "popularity": 6628,
+    "score": 6.16,
+    "popularity": 6625,
     "genres": [
       1,
       2,
@@ -149138,8 +149138,8 @@
     "episodes": null,
     "year": 2025,
     "season": "fall",
-    "score": 7.48,
-    "popularity": 10652,
+    "score": 7.47,
+    "popularity": 10650,
     "genres": [
       12
     ],
@@ -150979,8 +150979,8 @@
     "episodes": 1,
     "year": 2027,
     "season": "winter",
-    "score": 7.06,
-    "popularity": 6014,
+    "score": 7.14,
+    "popularity": 5655,
     "genres": [
       2,
       10
@@ -151223,7 +151223,7 @@
     "year": 2026,
     "season": "winter",
     "score": 7.69,
-    "popularity": 7540,
+    "popularity": 7537,
     "genres": [
       1,
       7
@@ -151251,7 +151251,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.04,
-    "popularity": 6045,
+    "popularity": 6035,
     "genres": [
       1,
       2,
@@ -151571,8 +151571,8 @@
     "episodes": 1,
     "year": 2026,
     "season": "fall",
-    "score": 6.49,
-    "popularity": 9612,
+    "score": 6.48,
+    "popularity": 9579,
     "genres": [
       4,
       24
@@ -152025,7 +152025,7 @@
     "year": 2026,
     "season": "fall",
     "score": 8.03,
-    "popularity": 3328,
+    "popularity": 3325,
     "genres": [
       1,
       2,
@@ -152130,8 +152130,8 @@
     "episodes": 25,
     "year": 2026,
     "season": "fall",
-    "score": 7.29,
-    "popularity": 3433,
+    "score": 7.28,
+    "popularity": 3427,
     "genres": [
       10
     ],
@@ -152879,7 +152879,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.41,
-    "popularity": 6870,
+    "popularity": 6865,
     "genres": [
       2,
       10,
@@ -153661,7 +153661,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.58,
-    "popularity": 6821,
+    "popularity": 6819,
     "genres": [
       4
     ],
@@ -153883,6 +153883,34 @@
     ],
     "studios": [
       1129
+    ]
+  },
+  {
+    "mal_id": 64467,
+    "anilist_id": 213497,
+    "title": "Sudachi no Maoujou",
+    "title_english": "The Fledgling Demon Lord's Starter Shop",
+    "slug": "sudachi-no-maoujou",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-bi5uWSWWtGmH.jpg",
+    "type": "TV",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2027,
+    "season": "winter",
+    "score": 7.06,
+    "popularity": 6522,
+    "genres": [
+      1,
+      2,
+      4,
+      10
+    ],
+    "themes": [],
+    "demographics": [
+      27
+    ],
+    "studios": [
+      439
     ]
   },
   {
@@ -154200,7 +154228,7 @@
     "year": 2026,
     "season": "summer",
     "score": 7.22,
-    "popularity": 9918,
+    "popularity": 9916,
     "genres": [
       4
     ],
@@ -154406,8 +154434,8 @@
     "episodes": 18,
     "year": 2027,
     "season": "winter",
-    "score": 7.77,
-    "popularity": 5615,
+    "score": 7.78,
+    "popularity": 5529,
     "genres": [
       1,
       2,
