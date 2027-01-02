@@ -52288,8 +52288,8 @@
     "episodes": 10,
     "year": 2014,
     "season": "winter",
-    "score": 6.77,
-    "popularity": 12260,
+    "score": 6.76,
+    "popularity": 12268,
     "genres": [
       36
     ],
@@ -111983,7 +111983,7 @@
     "year": 2021,
     "season": "spring",
     "score": 7.85,
-    "popularity": 6357,
+    "popularity": 6359,
     "genres": [
       1,
       2,
@@ -116433,12 +116433,12 @@
     "slug": "ni-tian-zhizun",
     "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx136862-s2HpY8Lg8qTS.jpg",
     "type": "ONA",
-    "status": "Currently Airing",
+    "status": "Finished Airing",
     "episodes": 580,
     "year": 2021,
     "season": "summer",
-    "score": 7.25,
-    "popularity": 10408,
+    "score": 7.39,
+    "popularity": 10427,
     "genres": [
       1,
       10
@@ -122011,7 +122011,7 @@
     "year": 2023,
     "season": "spring",
     "score": 7.73,
-    "popularity": 10087,
+    "popularity": 10089,
     "genres": [
       1,
       2,
@@ -123450,7 +123450,7 @@
     "year": 2023,
     "season": "spring",
     "score": 8.02,
-    "popularity": 8261,
+    "popularity": 8258,
     "genres": [
       1,
       2,
@@ -131687,7 +131687,7 @@
     "year": 2023,
     "season": "summer",
     "score": 8.48,
-    "popularity": 6568,
+    "popularity": 6569,
     "genres": [
       1,
       2,
@@ -132898,7 +132898,7 @@
     "year": 2023,
     "season": "fall",
     "score": 8.33,
-    "popularity": 8722,
+    "popularity": 8720,
     "genres": [
       1,
       2,
@@ -132953,8 +132953,8 @@
     "episodes": 59,
     "year": 2023,
     "season": "fall",
-    "score": 6.83,
-    "popularity": 8159,
+    "score": 6.82,
+    "popularity": 8161,
     "genres": [
       2,
       30
@@ -136036,6 +136036,33 @@
     ]
   },
   {
+    "mal_id": 57990,
+    "anilist_id": 174427,
+    "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+    "title_english": "In a World Filled with Zombies I'm the Only One Who Doesn't Get Attacked",
+    "slug": "zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+    "type": "TV",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2027,
+    "season": "winter",
+    "score": 6.27,
+    "popularity": 8300,
+    "genres": [
+      14,
+      49
+    ],
+    "themes": [],
+    "demographics": [
+      42
+    ],
+    "studios": [
+      2085,
+      2547
+    ]
+  },
+  {
     "mal_id": 58,
     "anilist_id": 58,
     "title": "Blue Gender",
@@ -136235,8 +136262,8 @@
     "episodes": 4,
     "year": 2024,
     "season": "spring",
-    "score": 5.75,
-    "popularity": 11589,
+    "score": 5.74,
+    "popularity": 11597,
     "genres": [
       12
     ],
@@ -139465,8 +139492,8 @@
     "episodes": 2,
     "year": 2026,
     "season": "fall",
-    "score": 7.08,
-    "popularity": 5155,
+    "score": 7.07,
+    "popularity": 5145,
     "genres": [
       2,
       10
@@ -140015,8 +140042,8 @@
     "episodes": null,
     "year": 2024,
     "season": "fall",
-    "score": 7.61,
-    "popularity": 7888,
+    "score": 7.6,
+    "popularity": 7893,
     "genres": [
       12
     ],
@@ -140964,7 +140991,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.16,
-    "popularity": 13925,
+    "popularity": 13787,
     "genres": [
       1,
       2,
@@ -143370,8 +143397,8 @@
     "episodes": 8,
     "year": 2026,
     "season": "fall",
-    "score": 7.1,
-    "popularity": 8024,
+    "score": 7.11,
+    "popularity": 7969,
     "genres": [
       10
     ],
@@ -143811,8 +143838,8 @@
     "episodes": 1,
     "year": 2025,
     "season": "winter",
-    "score": 7.46,
-    "popularity": 10234,
+    "score": 7.45,
+    "popularity": 10237,
     "genres": [
       12
     ],
@@ -144020,7 +144047,7 @@
     "year": 2025,
     "season": "spring",
     "score": 7.6,
-    "popularity": 8401,
+    "popularity": 8400,
     "genres": [
       36
     ],
@@ -144627,7 +144654,7 @@
     "year": 2025,
     "season": "spring",
     "score": 6.45,
-    "popularity": 9410,
+    "popularity": 9412,
     "genres": [
       1,
       2,
@@ -145620,7 +145647,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.16,
-    "popularity": 6625,
+    "popularity": 6618,
     "genres": [
       1,
       2,
@@ -149207,8 +149234,8 @@
     "episodes": null,
     "year": 2025,
     "season": "summer",
-    "score": 7.56,
-    "popularity": 9970,
+    "score": 7.55,
+    "popularity": 9956,
     "genres": [
       12
     ],
@@ -149310,8 +149337,8 @@
     "episodes": null,
     "year": 2025,
     "season": "fall",
-    "score": 6.39,
-    "popularity": 12482,
+    "score": 6.38,
+    "popularity": 12483,
     "genres": [
       12
     ],
@@ -150271,8 +150298,8 @@
     "episodes": 2,
     "year": 2025,
     "season": "fall",
-    "score": 7.23,
-    "popularity": 11021,
+    "score": 7.24,
+    "popularity": 11013,
     "genres": [
       12
     ],
@@ -150979,8 +151006,8 @@
     "episodes": 1,
     "year": 2027,
     "season": "winter",
-    "score": 7.14,
-    "popularity": 5655,
+    "score": 7.15,
+    "popularity": 5395,
     "genres": [
       2,
       10
@@ -151223,7 +151250,7 @@
     "year": 2026,
     "season": "winter",
     "score": 7.69,
-    "popularity": 7537,
+    "popularity": 7528,
     "genres": [
       1,
       7
@@ -151250,8 +151277,8 @@
     "episodes": null,
     "year": 2026,
     "season": "fall",
-    "score": 6.04,
-    "popularity": 6035,
+    "score": 6.01,
+    "popularity": 6002,
     "genres": [
       1,
       2,
@@ -152025,7 +152052,7 @@
     "year": 2026,
     "season": "fall",
     "score": 8.03,
-    "popularity": 3325,
+    "popularity": 3320,
     "genres": [
       1,
       2,
@@ -152131,7 +152158,7 @@
     "year": 2026,
     "season": "fall",
     "score": 7.28,
-    "popularity": 3427,
+    "popularity": 3419,
     "genres": [
       10
     ],
@@ -152464,6 +152491,33 @@
     "demographics": [],
     "studios": [
       300
+    ]
+  },
+  {
+    "mal_id": 63476,
+    "anilist_id": 207782,
+    "title": "Odebu Akujo ni Tensei shitara, Nazeka Last Boss Oujisama ni Shuuchaku sareteimasu",
+    "title_english": "The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+    "slug": "odebu-akujo-ni-tensei-shitara-nazeka-last-boss-oujisama-ni-shuuchaku-sareteimasu",
+    "image_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
+    "type": "TV",
+    "status": "Currently Airing",
+    "episodes": null,
+    "year": 2027,
+    "season": "winter",
+    "score": 6.83,
+    "popularity": 6080,
+    "genres": [
+      10,
+      22
+    ],
+    "themes": [
+      62,
+      83
+    ],
+    "demographics": [],
+    "studios": [
+      1813
     ]
   },
   {
@@ -152878,8 +152932,8 @@
     "episodes": 3,
     "year": 2026,
     "season": "fall",
-    "score": 6.41,
-    "popularity": 6865,
+    "score": 6.4,
+    "popularity": 6855,
     "genres": [
       2,
       10,
@@ -153661,7 +153715,7 @@
     "year": 2026,
     "season": "fall",
     "score": 6.58,
-    "popularity": 6819,
+    "popularity": 6800,
     "genres": [
       4
     ],
@@ -153897,8 +153951,8 @@
     "episodes": null,
     "year": 2027,
     "season": "winter",
-    "score": 7.06,
-    "popularity": 6522,
+    "score": 7.05,
+    "popularity": 5977,
     "genres": [
       1,
       2,
@@ -154227,8 +154281,8 @@
     "episodes": 26,
     "year": 2026,
     "season": "summer",
-    "score": 7.22,
-    "popularity": 9916,
+    "score": 7.21,
+    "popularity": 9904,
     "genres": [
       4
     ],
@@ -154409,8 +154463,8 @@
     "episodes": null,
     "year": null,
     "season": null,
-    "score": 6.4,
-    "popularity": 7830,
+    "score": 6.39,
+    "popularity": 7777,
     "genres": [
       37
     ],
@@ -154434,8 +154488,8 @@
     "episodes": 18,
     "year": 2027,
     "season": "winter",
-    "score": 7.78,
-    "popularity": 5529,
+    "score": 7.77,
+    "popularity": 5388,
     "genres": [
       1,
       2,
